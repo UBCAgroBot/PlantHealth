@@ -1,0 +1,12 @@
+torch>=2.2
+torchvision
+timm>=1.0
+peft>=0.11
+albumentations>=2.0
+opencv-python-headless
+scikit-learn
+pandas
+matplotlib
+pyyaml
+pillow
+tqdm
